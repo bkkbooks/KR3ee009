@@ -1,0 +1,746 @@
+canonical_identifier: bkk:krp/KR3ee009/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ee009/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楊敬齋針灸全書
+  identifiers:
+    krp: KR3ee009
+  tags:
+    kr-categories: KR3ee
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ee009.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 1, filename: KR3ee009_001-jc.yaml, hash: 'sha256:6d9adf4632b55911c27431c0c32dc7d3657e806c36d7780a90f6d64aae00dc17'}
+  - {seq: 3, filename: KR3ee009_003-jc.yaml, hash: 'sha256:40bf1fc404fbccc0b97b11729d00cdf564adfeafcb14bd557570f935d21497ea'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ee009_001-jc.markers.yaml, hash: 'sha256:8ea0acb7364ee56510213747b2ef492ea2e540c700e9a95484d42c32883e5579'}
+  - {seq: 3, role: markers, filename: assets/KR3ee009_003-jc.markers.yaml, hash: 'sha256:ade08bb73f211719fe61f29a3651a47e60d905ecd362cc47280fdf64b81ca133'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3ee009_jc_001-d2.h1s1
+    span:
+    - body
+    - 0
+    - 14952
+  label: 卷之上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ee009_jc_001-d2d2
+    span:
+    - body
+    - 3
+    - 1278
+  label: 周身經穴賦
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ee009_jc_001-d2d3
+    span:
+    - body
+    - 1278
+    - 1773
+  label: 論一穴有二名
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ee009_jc_001-d2d4
+    span:
+    - body
+    - 1773
+    - 2033
+  label: 論一穴有三名
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ee009_jc_001-d2d5
+    span:
+    - body
+    - 2033
+    - 2123
+  label: 論一穴有四名
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ee009_jc_001-d2d6
+    span:
+    - body
+    - 2123
+    - 2147
+  label: 論一穴有五名
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ee009_jc_001-d2d7
+    span:
+    - body
+    - 2147
+    - 2175
+  label: 論一穴有六名
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ee009_jc_001-d2d8
+    span:
+    - body
+    - 2175
+    - 2211
+  label: 論一名有二穴
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ee009_jc_001-d2d9
+    span:
+    - body
+    - 2211
+    - 14952
+  label: 金針賦序
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ee009_jc_001-d2.d9d8
+    span:
+    - body
+    - 2816
+    - 4526
+  label: 梓岐風谷飛經走氣撮要金針賦
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee009_jc_001-d2.d9d9
+    span:
+    - body
+    - 4526
+    - 5067
+  label: 流注指微賦
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee009_jc_001-d2.d9d10
+    span:
+    - body
+    - 5067
+    - 5696
+  label: 通玄指要賦
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee009_jc_001-d2.d9d11
+    span:
+    - body
+    - 5696
+    - 6092
+  label: 靈光賦
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee009_jc_001-d2.d9d12
+    span:
+    - body
+    - 6092
+    - 6921
+  label: 席弘賦
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ee009_jc_001-d2.d9d13
+    span:
+    - body
+    - 6921
+    - 14952
+  label: 標由賦
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3.h1s1
+    span:
+    - body
+    - 0
+    - 11717
+  label: 卷之下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d2
+    span:
+    - body
+    - 3
+    - 1851
+  label: 十二經脈歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d3
+    span:
+    - body
+    - 1851
+    - 2026
+  label: 十二經本一脈歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d4
+    span:
+    - body
+    - 2026
+    - 2127
+  label: 經穴起止歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d5
+    span:
+    - body
+    - 2127
+    - 2258
+  label: 十五脈絡歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d6
+    span:
+    - body
+    - 2258
+    - 2307
+  label: 經脈氣穴多少歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d7
+    span:
+    - body
+    - 2307
+    - 2437
+  label: 禁針穴歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d8
+    span:
+    - body
+    - 2437
+    - 2553
+  label: 禁針穴歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d9
+    span:
+    - body
+    - 2553
+    - 2598
+  label: 血忌歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d10
+    span:
+    - body
+    - 2598
+    - 2738
+  label: 逐日人神閉
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d11
+    span:
+    - body
+    - 2738
+    - 2877
+  label: 九宮尻神歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d12
+    span:
+    - body
+    - 2877
+    - 3022
+  label: 大乙人神歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d13
+    span:
+    - body
+    - 3022
+    - 3268
+  label: 孫思邈針十三鬼穴歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d14
+    span:
+    - body
+    - 3268
+    - 3529
+  label: 長桑君天星秘訣歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d15
+    span:
+    - body
+    - 3529
+    - 4202
+  label: 馬丹陽天星十二穴並治雜病歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d16
+    span:
+    - body
+    - 4202
+    - 4226
+  label: 四總穴歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d17
+    span:
+    - body
+    - 4226
+    - 4302
+  label: 千金十一穴歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d18
+    span:
+    - body
+    - 4302
+    - 4924
+  label: 治病十一證歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d19
+    span:
+    - body
+    - 4924
+    - 5485
+  label: 論子午注之法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d20
+    span:
+    - body
+    - 5485
+    - 5534
+  label: 五虎建元日時歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d21
+    span:
+    - body
+    - 5534
+    - 5583
+  label: 十二經納天干歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d22
+    span:
+    - body
+    - 5583
+    - 5618
+  label: 十二經納地支歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d23
+    span:
+    - body
+    - 5618
+    - 5678
+  label: 十二經之原歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d24
+    span:
+    - body
+    - 5678
+    - 6027
+  label: 子午流注十二經井榮俞原經合歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d25
+    span:
+    - body
+    - 6027
+    - 6686
+  label: 子午流注逐日按時定穴歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d26
+    span:
+    - body
+    - 6686
+    - 6844
+  label: 論經脈有奇經八脈
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d27
+    span:
+    - body
+    - 6844
+    - 7028
+  label: 奇經八脈周身交會歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d28
+    span:
+    - body
+    - 7028
+    - 7091
+  label: 八脈交會八穴歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d29
+    span:
+    - body
+    - 7091
+    - 7153
+  label: 八脈配八卦歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d30
+    span:
+    - body
+    - 7153
+    - 7215
+  label: 八穴相配合歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d31
+    span:
+    - body
+    - 7215
+    - 7266
+  label: 八法五虎建九日時歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d32
+    span:
+    - body
+    - 7266
+    - 7315
+  label: 八法逐日乾支歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d33
+    span:
+    - body
+    - 7315
+    - 7514
+  label: 八法臨時支幹歌
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d34
+    span:
+    - body
+    - 7514
+    - 7683
+  label: 飛騰八法歌與前法不同
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d35
+    span:
+    - body
+    - 7683
+    - 7794
+  label: 八穴交會八脈
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d36
+    span:
+    - body
+    - 7794
+    - 7857
+  label: 八穴主治病證
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d37
+    span:
+    - body
+    - 7857
+    - 8887
+  label: 流注之穴手不過肘
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d38
+    span:
+    - body
+    - 8887
+    - 8981
+  label: 周身折量法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d39
+    span:
+    - body
+    - 8981
+    - 9095
+  label: 光論取同身寸法
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d40
+    span:
+    - body
+    - 9095
+    - 9235
+  label: 頭部中行一十四穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d41
+    span:
+    - body
+    - 9235
+    - 9330
+  label: 頭部二行左右一十四穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d42
+    span:
+    - body
+    - 9330
+    - 9419
+  label: 頭部三行左右一十二穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d43
+    span:
+    - body
+    - 9419
+    - 9538
+  label: 側頭部左右二十六穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d44
+    span:
+    - body
+    - 9538
+    - 9812
+  label: 肩膀部左右二十六穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d45
+    span:
+    - body
+    - 9812
+    - 9961
+  label: 背部二行左右四十六穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d46
+    span:
+    - body
+    - 9961
+    - 10053
+  label: 背部三行二十八穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d47
+    span:
+    - body
+    - 10053
+    - 10145
+  label: 側頸部左右十八穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d48
+    span:
+    - body
+    - 10145
+    - 10208
+  label: 膺部中行七穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d49
+    span:
+    - body
+    - 10208
+    - 10273
+  label: 膺部二行左右十二穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d50
+    span:
+    - body
+    - 10273
+    - 10322
+  label: 膺部三行十二穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d51
+    span:
+    - body
+    - 10322
+    - 10370
+  label: 膺部四行十二穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d52
+    span:
+    - body
+    - 10370
+    - 10403
+  label: 側腋部八穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d53
+    span:
+    - body
+    - 10403
+    - 10522
+  label: 腹部中行十五穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d54
+    span:
+    - body
+    - 10522
+    - 10665
+  label: 腹部二行左右二十二穴並三行二十四穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d55
+    span:
+    - body
+    - 10665
+    - 10723
+  label: 腹部四行左右十四穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d56
+    span:
+    - body
+    - 10723
+    - 10851
+  label: 側脅部左右十二穴
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee009_jc_003-d3d57
+    span:
+    - body
+    - 10851
+    - 11717
+  label: 定取四花穴法
+  type: section
+  level: 2
+hash: sha256:f960705c1c7b8b1a31965d553a700b2fb0cbeaebc52d59b431d1d14f5d439cb1
