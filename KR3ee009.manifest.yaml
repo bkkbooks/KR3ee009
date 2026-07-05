@@ -17,11 +17,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3ee009_001.yaml, hash: 'sha256:d52eed52ac6a2daa52df010e5acccb1cdc816e3777092b29244b7cad63ed9e4a'}
-  - {seq: 3, filename: KR3ee009_003.yaml, hash: 'sha256:645d92b4e4232ef92f387a0e52db338fe5733d9f22f245be9b7dca61d0d6b0b6'}
+  - {seq: 1, filename: KR3ee009_001.yaml, hash: 'sha256:6d9adf4632b55911c27431c0c32dc7d3657e806c36d7780a90f6d64aae00dc17'}
+  - {seq: 3, filename: KR3ee009_003.yaml, hash: 'sha256:40bf1fc404fbccc0b97b11729d00cdf564adfeafcb14bd557570f935d21497ea'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ee009_001.markers.yaml, hash: 'sha256:0a3e9088701fcef3ec3fcce37280d95643ff7841583e163ae3282efc212f9e6e'}
-  - {seq: 3, role: markers, filename: assets/KR3ee009_003.markers.yaml, hash: 'sha256:d9ad1ab4d547350f28ef21cae64a94665f851620e49838d618d8e42cf9793597'}
+  - {seq: 1, role: markers, filename: assets/KR3ee009_001.markers.yaml, hash: 'sha256:340ebe945c0dd6600ddbd2a1967b5b26de7002aee4e0d688f6413a68839ca233'}
+  - {seq: 3, role: markers, filename: assets/KR3ee009_003.markers.yaml, hash: 'sha256:12b8ed3bef153644508916e3b86fcc64ae60011dcf1d832419a27ec010042cdc'}
 table_of_contents:
 - ref:
     seq: 1
@@ -743,7 +743,4 @@ table_of_contents:
   label: 定取四花穴法
   type: section
   level: 2
-hash: sha256:4c0cc5a18a48349a8af3d3f486578e47a5b994d3971506013da74825eef7e29d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:2ec31e3167d9d84d0b6822d0b79bc96aec97458b429b7a67ba592202f3232776
