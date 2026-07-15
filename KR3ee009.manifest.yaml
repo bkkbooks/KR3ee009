@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ee009/v1
 canonical_location: https://kanripo.org/bkk/KR3ee009/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 楊敬齋針灸全書
   identifiers:
@@ -17,11 +17,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3ee009_001.yaml, hash: 'sha256:6d9adf4632b55911c27431c0c32dc7d3657e806c36d7780a90f6d64aae00dc17'}
-  - {seq: 3, filename: KR3ee009_003.yaml, hash: 'sha256:40bf1fc404fbccc0b97b11729d00cdf564adfeafcb14bd557570f935d21497ea'}
+  - {seq: 1, filename: KR3ee009_001.yaml, hash: 'sha256:6da6e6fe6206c1bbec31d0ee53edd158bd26cb287cbca5ee60e30f610e83c7ae'}
+  - {seq: 3, filename: KR3ee009_003.yaml, hash: 'sha256:846b3970b92f954099b99f03ed2465f70a46a3e014a63735a631e743453ee20b'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ee009_001.markers.yaml, hash: 'sha256:340ebe945c0dd6600ddbd2a1967b5b26de7002aee4e0d688f6413a68839ca233'}
-  - {seq: 3, role: markers, filename: assets/KR3ee009_003.markers.yaml, hash: 'sha256:12b8ed3bef153644508916e3b86fcc64ae60011dcf1d832419a27ec010042cdc'}
+  - {seq: 1, role: markers, filename: assets/KR3ee009_001.markers.yaml, hash: 'sha256:8857f8d85988ff8f258b4cfee621c9f8826ee7e19463dc018c8ac9815d09a749'}
+  - {seq: 3, role: markers, filename: assets/KR3ee009_003.markers.yaml, hash: 'sha256:0d6decbc84805fcfc6ef157acb1ee7e0a76d4ad7ed7baee7c2188cb38e7e04c2'}
 table_of_contents:
 - ref:
     seq: 1
@@ -743,4 +743,7 @@ table_of_contents:
   label: 定取四花穴法
   type: section
   level: 2
-hash: sha256:2ec31e3167d9d84d0b6822d0b79bc96aec97458b429b7a67ba592202f3232776
+hash: sha256:44e8c1493ccf13feb04f5c83fdf81318d1e168c4cf74c84ce8dfc79b1412a388
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
