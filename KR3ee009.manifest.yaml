@@ -20,8 +20,8 @@ assets:
   - {seq: 1, filename: KR3ee009_001.yaml, hash: 'sha256:6da6e6fe6206c1bbec31d0ee53edd158bd26cb287cbca5ee60e30f610e83c7ae'}
   - {seq: 3, filename: KR3ee009_003.yaml, hash: 'sha256:846b3970b92f954099b99f03ed2465f70a46a3e014a63735a631e743453ee20b'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ee009_001.markers.yaml, hash: 'sha256:8857f8d85988ff8f258b4cfee621c9f8826ee7e19463dc018c8ac9815d09a749'}
-  - {seq: 3, role: markers, filename: assets/KR3ee009_003.markers.yaml, hash: 'sha256:0d6decbc84805fcfc6ef157acb1ee7e0a76d4ad7ed7baee7c2188cb38e7e04c2'}
+  - {seq: 1, role: markers, filename: assets/KR3ee009_001.markers.yaml, hash: 'sha256:a57a9769b6ca5383b4b4ca1e847205cabf27872bf2e8a7a93dea704853cc83c7'}
+  - {seq: 3, role: markers, filename: assets/KR3ee009_003.markers.yaml, hash: 'sha256:7999cf38dd41b8e9f2781b9de687cd929fc628979aab40f68e14b383ad74d182'}
 table_of_contents:
 - ref:
     seq: 1
@@ -743,7 +743,7 @@ table_of_contents:
   label: 定取四花穴法
   type: section
   level: 2
-hash: sha256:44e8c1493ccf13feb04f5c83fdf81318d1e168c4cf74c84ce8dfc79b1412a388
+hash: sha256:3cd7df510b278031a61000f7d525fac8ea0a76e9d27601bb6c21990c72f39cd9
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
